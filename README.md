@@ -56,3 +56,7 @@ Add a line to `CATALOG` in `game.js`: category, spoken name, model path under `m
 - glTF files that leave out metalness default to fully metallic, which made plain colors look chalky; the loader sets metalness to 0 unless the material is named "metal".
 - Object size is `ITEM_SIZE` in `game.js` (0.525, reduced 25% on request).
 - The child's name is deliberately kept out of the game files and the portal card.
+
+## License
+
+The game's code (`index.html`, `style.css`, `game.js`, `tools/`) is MIT licensed; see `LICENSE`. The 3D models are Kenney's, CC0 (`LICENSE-kenney.txt`). three.js and cannon-es in `lib/` keep their own MIT licenses.
