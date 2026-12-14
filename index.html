@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="Spin Spin">
+<meta name="theme-color" content="#bfe6ff">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="apple-touch-icon" href="icons/icon-180.png">
+<link rel="icon" href="icons/favicon.ico" sizes="any">
+<link rel="icon" type="image/png" sizes="32x32" href="icons/favicon-32.png">
+<title>Spin Spin Washer</title>
+<link rel="stylesheet" href="style.css">
+<script type="importmap">
+{ "imports": {
+  "three": "./lib/three.module.js",
+  "three/addons/": "./lib/addons/",
+  "cannon-es": "./lib/cannon-es.js"
+} }
+</script>
+</head>
+<body>
+<div id="app">
+  <div id="stage"><canvas id="view"></canvas><div id="bignum"></div></div>
+  <div id="panel">
+    <div id="slots"></div>
+
+    <section id="p-load" class="page">
+      <div id="tabs"></div>
+      <div id="grid"></div>
+      <button id="btn-close" class="big go" disabled aria-label="Close the door">
+        <span class="ico">&#9654;</span>
+      </button>
+    </section>
+
+    <section id="p-timer" class="page">
+      <div id="times"></div>
+      <div class="row">
+        <button id="btn-back" class="big back" aria-label="Open the door"><span class="ico">&#9664;</span></button>
+        <button id="btn-start" class="big go" aria-label="Start"><span class="ico">&#9654;</span></button>
+      </div>
+    </section>
+
+    <section id="p-wash" class="page">
+      <div id="remain"></div>
+      <div id="dots"></div>
+    </section>
+
+    <section id="p-unload" class="page">
+      <div id="unload-hint">&#128072;</div>
+      <button id="btn-again" class="big again" aria-label="Wash again"><span class="ico">&#8635;</span></button>
+    </section>
+  </div>
+</div>
+
+<div id="start">
+  <div class="title">Spin Spin</div>
+  <div id="progress"><div id="bar"></div></div>
+</div>
+
+<div id="gear" aria-label="Grown-up settings (press and hold)">&#9881;</div>
+<div id="settings">
+  <div class="box">
+    <h2>Grown-up settings</h2>
+    <label><input type="checkbox" id="opt-voice" checked> Voice (names and counting)</label>
+    <label><input type="checkbox" id="opt-sound" checked> Sounds</label>
+    <label><input type="checkbox" id="opt-countdown" checked> Say the countdown (last 10 seconds)</label>
+    <button id="btn-settings-close">Done</button>
+    <p class="credit">3D models by Kenney (kenney.nl), CC0.</p>
+  </div>
+</div>
+
+<script type="module" src="game.js"></script>
+</body>
+</html>
